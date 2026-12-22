@@ -466,7 +466,7 @@ const PortfolioPage = () => {
     url: BASE_URL,
     logo: `${BASE_URL}/favicon.png`,
     telephone: "+233247233996",
-    email: "info@gotechpluz.com",
+    email: "jimmydarkey@gmail.com",
     address: {
       "@type": "PostalAddress",
       streetAddress: "La Tebu Cr",

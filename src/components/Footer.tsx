@@ -82,7 +82,7 @@ const Footer = () => {
                   <p className="mt-1 text-xs text-muted-foreground">{helperText}</p>
                 </li>
                 <li>Call: {callFallback}</li>
-                <li>info@gotechpluz.com</li>
+                <li>jimmydarkey@gmail.com</li>
                 <li>La Tebu Cr, Accra-Ghana</li>
               </ul>
             </div>
