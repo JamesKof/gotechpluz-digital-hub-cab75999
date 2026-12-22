@@ -194,3 +194,17 @@ body {
 html[dir="rtl"] body {
   text-align: right;
 }
+
+/* --- Hide the "Edit with Lovable" badge injected by hosting --- */
+#lovable-badge,
+#lovable-badge * {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+}
